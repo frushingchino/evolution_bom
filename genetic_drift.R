@@ -1,4 +1,4 @@
-
+#Genetic Drift Program based on Avise (1994), 126-128
 drift = function(lines, N)
    { 
   #Initialize beginning generation
@@ -13,7 +13,8 @@ drift = function(lines, N)
     return(lineages)
 }
 
-print(result <- length(unique(drift(20,4))))
-results <- replicate(5000, length(unique(drift(20,4))))
+
+
+results <- replicate(5000, length(unique(drift(18,19))))
 mean(results)
                    
